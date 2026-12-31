@@ -1,0 +1,61 @@
+name: Something is broken
+description: A crash, a bug, a recipe that doesn't work, a colonist on strike
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Modpack version
+      placeholder: "For example 2.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect to happen instead?
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How can I make it happen too?
+      placeholder: |
+        1. Place a ...
+        2. Right-click it with ...
+        3. Boom
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you playing?
+      options:
+        - Single player
+        - On a server
+        - Open to LAN
+    validations:
+      required: true
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Launcher
+      options:
+        - CurseForge App
+        - Prism Launcher
+        - Another one
+  - type: textarea
+    id: changes
+    attributes:
+      label: Did you add, remove or update any mods?
+      placeholder: "No, or a list of what you changed"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Crash report or log
+      description: Drop the file from the crash-reports folder here, or logs/latest.log if there is no crash report. Logs can contain your player name and the address of your server, so take those out if you want to keep them private.
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots
+      description: Drop them here if they help.

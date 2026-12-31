@@ -1,0 +1,21 @@
+name: I have an idea
+description: A mod, a recipe or a change you'd like to see in the pack
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it make better in your game?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the mod
+      description: Only if it's about adding one. It has to be on CurseForge and work with Minecraft 1.21.1 on NeoForge.
