@@ -49,6 +49,9 @@ public class ColonyHelper {
         NeoForge.EVENT_BUS.addListener(VillagerRules::onLevelTick);
         NeoForge.EVENT_BUS.addListener(DryFeet::onJoin);
         NeoForge.EVENT_BUS.addListener(DryFeet::onEntityTick);
+        NeoForge.EVENT_BUS.addListener(PenFences::onEntityTick);
+        NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, PenFences::onJump);
+        NeoForge.EVENT_BUS.addListener(PenFences::onServerStopped);
         NeoForge.EVENT_BUS.addListener(VillagerRules::onLogin);
         NeoForge.EVENT_BUS.addListener(VillagerRules::onSetSpawn);
         NeoForge.EVENT_BUS.addListener(VillagerRules::onWakeUp);

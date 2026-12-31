@@ -30,6 +30,9 @@ final class HelperConfig {
     static final ModConfigSpec.IntValue SHELTER_RANGE;
     static final ModConfigSpec.ConfigValue<List<? extends String>> SHELTER_ANIMALS;
 
+    static final ModConfigSpec.BooleanValue PENS;
+    static final ModConfigSpec.IntValue PEN_RANGE;
+
     static final ModConfigSpec.BooleanValue VILLAGERS;
     static final ModConfigSpec.IntValue VILLAGER_RANGE;
     static final ModConfigSpec.IntValue FIELD_MARGIN;
@@ -93,6 +96,12 @@ final class HelperConfig {
                 "minecraft:cow", "minecraft:mooshroom", "minecraft:pig", "minecraft:sheep", "minecraft:chicken",
                 "minecraft:goat", "minecraft:rabbit", "minecraft:horse", "minecraft:donkey", "minecraft:mule",
                 "minecraft:llama", "minecraft:camel", "friendsandfoes:moobloom", "icys-better-horses:*"), () -> "minecraft:cow", o -> o instanceof String);
+        b.pop();
+
+        b.comment("Animals close to a fence can't get onto full blocks, so pens made of fences and blocks hold them. Half blocks are fine.",
+                "What counts as a fence: block tag hearthlands_colony_helper:pen_fences.").push("pens");
+        PENS = b.define("enabled", true);
+        PEN_RANGE = b.comment("How close, in blocks.").defineInRange("range", 5, 1, 16);
         b.pop();
 
         b.comment("Normal villagers that live in a colony. They skip beds, job blocks and bells inside huts, players' last beds, and colony fields.").push("villagers");

@@ -1,0 +1,8 @@
+{
+  "values": [
+    "#minecraft:fences",
+    "#minecraft:fence_gates",
+    { "id": "#c:fences", "required": false },
+    { "id": "#c:fence_gates", "required": false }
+  ]
+}

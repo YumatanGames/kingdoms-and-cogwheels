@@ -41,7 +41,7 @@ def parts = [
          text: "Broken metal gear leaves scrap that melts back into its ingot. Also adds blocks of steel, diamond-infused steel and netherite-infused steel."],
         [dir: 'Hearthlands Rugs', id: 'hearthlands_rugs', version: '1.0.2', name: 'K&C Helper: Rugs',
          text: "Rugs from the head of an animal and its fur or hide, for the floor or the wall. Every rug shows the very animal it was made from."],
-        [dir: 'Hearthlands Colony Helper', id: 'hearthlands_colony_helper', version: '1.4.0', name: 'K&C Helper: Colony',
+        [dir: 'Hearthlands Colony Helper', id: 'hearthlands_colony_helper', version: '1.5.0', name: 'K&C Helper: Colony',
          text: "Small helpers for MineColonies: danger warnings, an item magnet for herders and farmers, night shelter for animals, food ranks for dishes of other mods, villagers that leave the colony's things alone, and more."],
         [dir: 'Kingdoms and Cogwheels Menu', id: 'kcw_menu', version: '1.0.2', name: 'K&C Helper: Menu',
          text: "The warm, wooden menus of the pack."],
