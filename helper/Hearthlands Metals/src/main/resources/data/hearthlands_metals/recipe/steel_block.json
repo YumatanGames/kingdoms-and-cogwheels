@@ -1,0 +1,8 @@
+{
+  "neoforge:conditions": [ { "type": "neoforge:item_exists", "item": "magistuarmory:steel_ingot" } ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [ "###", "###", "###" ],
+  "key": { "#": { "item": "magistuarmory:steel_ingot" } },
+  "result": { "id": "hearthlands_metals:steel_block", "count": 1 }
+}

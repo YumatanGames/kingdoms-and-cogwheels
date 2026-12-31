@@ -1,0 +1,9 @@
+{
+  "neoforge:conditions": [ { "type": "neoforge:item_exists", "item": "betternether:cincinnasite_ingot" } ],
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": { "item": "hearthlands_metals:cincinnasite_scrap" },
+  "result": { "id": "betternether:cincinnasite_ingot" },
+  "experience": 0.1,
+  "cookingtime": 200
+}

@@ -1,0 +1,8 @@
+{
+  "neoforge:conditions": [ { "type": "neoforge:item_exists", "item": "kubejs:diamond_infused_steel_ingot" } ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [ "###", "###", "###" ],
+  "key": { "#": { "item": "kubejs:diamond_infused_steel_ingot" } },
+  "result": { "id": "hearthlands_metals:diamond_infused_steel_block", "count": 1 }
+}

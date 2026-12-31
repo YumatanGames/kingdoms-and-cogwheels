@@ -1,0 +1,86 @@
+import groovy.json.JsonOutput
+
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = project.neo_version
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+    mods { "${mod_id}" { sourceSet(sourceSets.main) } }
+}
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
+            neo_version: neo_version, loader_version_range: loader_version_range,
+            mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// The small mods go inside as they are, only with the names and texts for the public. Their ids stay, because
+// worlds remember them. Build each one in its own folder first.
+def only = " Only made for the modpack YANDO's Kingdoms & Cogwheels."
+def parts = [
+        [dir: 'Hearthlands Looks', id: 'hearthlands_looks', version: '1.1.1', name: 'K&C Helper: Looks',
+         text: "The people of Villagers Reborn are put together from parts, fit the biome they come from and pass their looks and family name on to their children. The parts are cut from MineColonies' colonists (GPL 3)."],
+        [dir: 'Hearthlands Metals', id: 'hearthlands_metals', version: '1.0.2', name: 'K&C Helper: Metals',
+         text: "Broken metal gear leaves scrap that melts back into its ingot. Also adds blocks of steel, diamond-infused steel and netherite-infused steel."],
+        [dir: 'Hearthlands Rugs', id: 'hearthlands_rugs', version: '1.0.2', name: 'K&C Helper: Rugs',
+         text: "Rugs from the head of an animal and its fur or hide, for the floor or the wall. Every rug shows the very animal it was made from."],
+        [dir: 'Hearthlands Colony Helper', id: 'hearthlands_colony_helper', version: '1.4.0', name: 'K&C Helper: Colony',
+         text: "Small helpers for MineColonies: danger warnings, an item magnet for herders and farmers, night shelter for animals, food ranks for dishes of other mods, villagers that leave the colony's things alone, and more."],
+        [dir: 'Kingdoms and Cogwheels Menu', id: 'kcw_menu', version: '1.0.1', name: 'K&C Helper: Menu',
+         text: "The warm, wooden menus of the pack."],
+        [dir: 'TreeChop Diagonal Logs', id: 'treechop_diagonal_logs', version: '1.0.0', name: 'K&C Helper: TreeChop Diagonal Logs',
+         text: "Makes TreeChop also follow logs that branch diagonally downward, so whole trees fall."],
+]
+def innerTasks = parts.collect { part ->
+    tasks.register("inner_${part.id}", Zip) {
+        def jar = file("../${part.dir}/build/libs/${part.id}-${part.version}.jar")
+        inputs.file jar
+        inputs.property 'texts', part.toString()
+        destinationDirectory = layout.buildDirectory.dir('inner')
+        archiveFileName = "${part.id}-${part.version}.jar"
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+        from(zipTree(jar)) {
+            // Changed copies of Villagers Reborn's pictures (All Rights Reserved). Repaint makes them in the player's game.
+            exclude 'assets/slimpatch/textures/entity/human_*/**'
+            filesMatching('META-INF/neoforge.mods.toml') {
+                filter { String line ->
+                    line.startsWith('displayName=') ? "displayName=\"${part.name}\"".toString()
+                            : line.startsWith('authors=') ? 'authors="YANDO"'
+                            : line.startsWith("description='''") ? "description='''${part.text}${only}'''".toString() : line
+                }
+            }
+        }
+    }
+}
+def jarList = tasks.register('jarList') {
+    def out = layout.buildDirectory.file('jarlist/metadata.json')
+    def json = JsonOutput.prettyPrint(JsonOutput.toJson([jars: parts.collect { [
+            identifier: [group: 'ht.hearthlands', artifact: it.id], version: [range: "[${it.version},)".toString(), artifactVersion: it.version],
+            path: "META-INF/jarjar/${it.id}-${it.version}.jar".toString(), isObfuscated: false] }]))
+    inputs.property 'json', json
+    outputs.file out
+    doLast { out.get().asFile.text = json }
+}
+tasks.named('jar') {
+    innerTasks.each { t -> from(t) { into 'META-INF/jarjar' } }
+    from(jarList) { into 'META-INF/jarjar' }
+    from('LICENSE') { rename { 'LICENSE_kcw_helper' } }
+}

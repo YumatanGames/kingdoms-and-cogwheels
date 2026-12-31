@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ht.hearthlands.treechopdiag.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TreeDetectorBuilderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

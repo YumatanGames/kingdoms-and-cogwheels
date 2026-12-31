@@ -1,0 +1,9 @@
+{
+  "neoforge:conditions": [ { "type": "neoforge:item_exists", "item": "aquaculture:neptunium_ingot" } ],
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": { "item": "hearthlands_metals:neptunium_scrap" },
+  "result": { "id": "aquaculture:neptunium_ingot" },
+  "experience": 0.1,
+  "cookingtime": 100
+}

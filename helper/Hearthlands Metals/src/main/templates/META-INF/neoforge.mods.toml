@@ -1,0 +1,113 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mixins]]
+config="hearthlands_metals.mixins.json"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="YANDO"
+description='''Scrap for every metal in the pack: broken metal gear leaves scrap that melts back into its ingot, for players and colonists. Replaces the scrap of the Bonded mod. Also adds blocks of steel, diamond-infused steel and netherite-infused steel. Needed on the server and on every client.'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="bonded"
+type="optional"
+versionRange="[5,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecolonies"
+type="optional"
+versionRange="[1.1.1446,)"
+ordering="AFTER"
+side="BOTH"
+
+# Only so that the new tool names load after this mod's own.
+[[dependencies.${mod_id}]]
+modId="magistuarmory"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Only so that the new tool names load after this mod's own.
+[[dependencies.${mod_id}]]
+modId="simplyswords"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Only so that the new tool names load after this mod's own.
+[[dependencies.${mod_id}]]
+modId="farmersdelight"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Only so that the new tool names load after this mod's own.
+[[dependencies.${mod_id}]]
+modId="aquaculture"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Only so that the new tool names load after this mod's own.
+[[dependencies.${mod_id}]]
+modId="betterend"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Only so that the new tool names load after this mod's own.
+[[dependencies.${mod_id}]]
+modId="betterarcheology"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Only so that the new tool names load after this mod's own.
+[[dependencies.${mod_id}]]
+modId="yo_hooks"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Only so that the new tool names load after this mod's own.
+[[dependencies.${mod_id}]]
+modId="vanillabackport"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Only so that the new tool names load after this mod's own.
+[[dependencies.${mod_id}]]
+modId="farm_and_charm"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

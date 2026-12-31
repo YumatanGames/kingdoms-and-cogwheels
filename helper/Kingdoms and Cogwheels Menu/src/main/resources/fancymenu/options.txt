@@ -1,0 +1,9 @@
+##[customization]
+B:show_customization_overlay = 'false';
+##[global_customizations]
+S:global_button_label_base_color = '#FFF0D8';
+S:global_button_label_hover_color = '#FFE08A';
+S:global_slider_label_base_color = '#FFF0D8';
+S:global_slider_label_hover_color = '#FFE08A';
+##[tutorial]
+B:show_welcome_screen = 'false';

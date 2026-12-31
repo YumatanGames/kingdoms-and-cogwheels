@@ -1,0 +1,9 @@
+{
+  "neoforge:conditions": [ { "type": "neoforge:item_exists", "item": "antiquelegacy:tin_ingot" } ],
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": { "item": "hearthlands_metals:tin_scrap" },
+  "result": { "id": "antiquelegacy:tin_ingot" },
+  "experience": 0.1,
+  "cookingtime": 100
+}

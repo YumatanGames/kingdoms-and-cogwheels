@@ -1,0 +1,1 @@
+{ "type": "minecraft:block", "pools": [ { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "hearthlands_metals:diamond_infused_steel_block" } ], "conditions": [ { "condition": "minecraft:survives_explosion" } ] } ] }

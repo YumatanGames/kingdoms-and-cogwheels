@@ -1,0 +1,37 @@
+{
+    "replace":  false,
+    "deny":  [
+                 {
+                     "type":  "tag",
+                     "id":  "c:ingots"
+                 },
+                 {
+                     "type":  "tag",
+                     "id":  "c:nuggets"
+                 },
+                 {
+                     "type":  "tag",
+                     "id":  "c:gems"
+                 },
+                 {
+                     "type":  "tag",
+                     "id":  "c:raw_materials"
+                 },
+                 {
+                     "type":  "tag",
+                     "id":  "c:storage_blocks"
+                 },
+                 {
+                     "type":  "tag",
+                     "id":  "minecraft:planks"
+                 },
+                 {
+                     "type":  "tag",
+                     "id":  "minecraft:logs"
+                 },
+                 {
+                     "type":  "namespace",
+                     "id":  "cratedelight"
+                 }
+             ]
+}

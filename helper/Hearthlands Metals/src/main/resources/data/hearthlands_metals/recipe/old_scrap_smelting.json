@@ -1,0 +1,9 @@
+{
+  "neoforge:conditions": [ { "type": "neoforge:item_exists", "item": "bonded:scrap" } ],
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": { "item": "bonded:scrap" },
+  "result": { "id": "minecraft:iron_nugget" },
+  "experience": 0.0,
+  "cookingtime": 200
+}

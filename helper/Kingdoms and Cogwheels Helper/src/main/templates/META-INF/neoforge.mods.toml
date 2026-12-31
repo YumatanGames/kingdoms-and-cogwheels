@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/YumatanGames/kingdoms-and-cogwheels/issues"
+
+[[mixins]]
+config="kcw_helper.mixins.json"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="YANDO"
+credits="Villager clothes, hair and faces are cut from MineColonies' colonists (GPL 3). The scrap picture comes from Bonded (MIT)."
+displayURL="https://www.curseforge.com/minecraft/modpacks/kingdoms-cogwheels"
+logoFile="kcw_helper.png"
+description='''Only made for the modpack YANDO's Kingdoms & Cogwheels. It can break any other game, and there is no support for using it anywhere else.'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"

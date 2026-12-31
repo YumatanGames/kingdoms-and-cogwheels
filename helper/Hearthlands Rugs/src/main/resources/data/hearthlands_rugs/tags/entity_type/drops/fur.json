@@ -1,0 +1,11 @@
+{"values":[
+  "minecraft:wolf",
+  "minecraft:fox",
+  "minecraft:ocelot",
+  "minecraft:goat",
+  "minecraft:llama",
+  "minecraft:trader_llama",
+  {"id":"naturalist:deer","required":false},
+  {"id":"naturalist:anteater","required":false},
+  {"id":"naturalist:skunk","required":false}
+]}

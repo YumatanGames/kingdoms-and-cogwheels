@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "ht.hearthlands.colonyhelper.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": ["AcquirePoiMixin", "CitizenFoodHandlerMixin", "EntityAIWorkCookMixin", "EntityMixin", "EntityTypeMixin", "FoodUtilsMixin", "HarvestFarmlandMixin", "ItemEntityMixin", "PathFinderMixin", "RecyclingBlacklistMixin", "SaturationTrackerMixin", "SetClosestHomeAsWalkTargetMixin", "SmarterFarmersMixin", "VacationerMixin", "VillagerMakeLoveMixin", "WalkNodeEvaluatorMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

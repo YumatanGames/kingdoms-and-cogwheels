@@ -1,0 +1,1 @@
+{ "neoforge:conditions": [ { "type": "neoforge:false" } ], "criteria": { "never": { "trigger": "minecraft:impossible" } } }

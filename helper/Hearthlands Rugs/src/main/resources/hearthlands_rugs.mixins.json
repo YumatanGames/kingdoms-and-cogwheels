@@ -1,0 +1,1 @@
+{"required":true,"package":"ht.hearthlands.rugs.mixin","compatibilityLevel":"JAVA_21","minVersion":"0.8.5","client":["ItemFrameRendererMixin","ItemFrameMixin","FastItemFrameRendererMixin"],"injectors":{"defaultRequire":0}}

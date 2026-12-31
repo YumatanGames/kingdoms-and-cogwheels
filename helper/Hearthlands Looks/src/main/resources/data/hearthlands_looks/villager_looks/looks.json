@@ -1,0 +1,22 @@
+{
+  "biomes": {
+    "snow":    { "fair": 78, "tan": 15, "dark": 7 },
+    "taiga":   { "fair": 72, "tan": 19, "dark": 9 },
+    "plains":  { "fair": 52, "tan": 31, "dark": 17 },
+    "swamp":   { "fair": 48, "tan": 32, "dark": 20 },
+    "jungle":  { "fair": 14, "tan": 44, "dark": 42 },
+    "desert":  { "fair": 12, "tan": 52, "dark": 36 },
+    "savanna": { "fair": 10, "tan": 30, "dark": 60 }
+  },
+  "hair": {
+    "fair": { "black": 14, "darkbrown": 20, "brown": 22, "lightbrown": 16, "blond": 18, "red": 10 },
+    "tan":  { "black": 36, "darkbrown": 34, "brown": 20, "lightbrown": 6, "blond": 2, "red": 2 },
+    "dark": { "black": 62, "darkbrown": 30, "brown": 7, "lightbrown": 1 }
+  },
+  "eyes": {
+    "fair": { "blue": 32, "green": 18, "hazel": 14, "brown": 24, "grey": 12 },
+    "tan":  { "blue": 6, "green": 12, "hazel": 24, "brown": 54, "grey": 4 },
+    "dark": { "green": 3, "hazel": 13, "brown": 84 }
+  },
+  "chances": { "curly_fair": 15, "curly_tan": 25, "curly_dark": 50, "bald": 4, "beard": 38, "elders": 9, "rich": 10, "surprise": 6 }
+}

@@ -1,0 +1,33 @@
+{
+  "values": [
+    {"id": "#safepaths:is_path", "required": false},
+    {"id": "minecraft:dirt_path", "required": false},
+    {"id": "minecraft:coarse_dirt", "required": false},
+    {"id": "minecraft:gravel", "required": false},
+    {"id": "minecraft:cobblestone", "required": false},
+    {"id": "minecraft:cobblestone_slab", "required": false},
+    {"id": "minecraft:cobblestone_stairs", "required": false},
+    {"id": "minecraft:mossy_cobblestone", "required": false},
+    {"id": "minecraft:mossy_cobblestone_slab", "required": false},
+    {"id": "minecraft:mossy_cobblestone_stairs", "required": false},
+    {"id": "minecraft:stone_brick_slab", "required": false},
+    {"id": "minecraft:stone_brick_stairs", "required": false},
+    {"id": "#minecraft:stone_bricks", "required": false},
+    {"id": "minecraft:bricks", "required": false},
+    {"id": "minecraft:brick_slab", "required": false},
+    {"id": "minecraft:brick_stairs", "required": false},
+    {"id": "minecraft:packed_mud", "required": false},
+    {"id": "minecraft:mud_bricks", "required": false},
+    {"id": "minecraft:stone_slab", "required": false},
+    {"id": "minecraft:stone_stairs", "required": false},
+    {"id": "minecraft:cobbled_deepslate", "required": false},
+    {"id": "minecraft:cobbled_deepslate_slab", "required": false},
+    {"id": "minecraft:cobbled_deepslate_stairs", "required": false},
+    {"id": "minecraft:andesite_slab", "required": false},
+    {"id": "minecraft:andesite_stairs", "required": false},
+    {"id": "minecraft:tuff_bricks", "required": false},
+    {"id": "minecraft:tuff_brick_slab", "required": false},
+    {"id": "biomeswevegone:lush_dirt_path", "required": false},
+    {"id": "biomeswevegone:sandy_dirt_path", "required": false}
+  ]
+}

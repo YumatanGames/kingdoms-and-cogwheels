@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "injectors": {"defaultRequire": 0},
+  "minVersion": "0.8",
+  "package": "ht.hearthlands.kcwhelper.mixin",
+  "plugin": "ht.hearthlands.kcwhelper.FirstStart",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["StructureTemplateManagerMixin", "StructureTemplateMixin"]
+}

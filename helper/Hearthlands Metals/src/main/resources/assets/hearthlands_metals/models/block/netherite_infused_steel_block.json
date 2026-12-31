@@ -1,0 +1,1 @@
+{ "parent": "minecraft:block/cube_all", "textures": { "all": "hearthlands_metals:block/netherite_infused_steel_block" } }

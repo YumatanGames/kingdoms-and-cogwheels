@@ -1,0 +1,9 @@
+{
+  "required": false,
+  "injectors": {"defaultRequire": 0},
+  "minVersion": "0.8",
+  "package": "ht.hearthlands.kcwmenu.mixin",
+  "plugin": "ht.hearthlands.kcwmenu.Setup",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SelectionListMixin", "TextBoxMixin"]
+}

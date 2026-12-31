@@ -1,0 +1,20 @@
+{
+    "item.hearthlands_metals.iron_scrap":  "Iron Scrap",
+    "item.hearthlands_metals.gold_scrap":  "Gold Scrap",
+    "item.hearthlands_metals.copper_scrap":  "Copper Scrap",
+    "item.hearthlands_metals.tin_scrap":  "Tin Scrap",
+    "item.hearthlands_metals.bronze_scrap":  "Bronze Scrap",
+    "item.hearthlands_metals.silver_scrap":  "Silver Scrap",
+    "item.hearthlands_metals.steel_scrap":  "Steel Scrap",
+    "item.hearthlands_metals.mythril_scrap":  "Mythril Scrap",
+    "item.hearthlands_metals.neptunium_scrap":  "Neptunium Scrap",
+    "item.hearthlands_metals.thallasium_scrap":  "Thallasium Scrap",
+    "item.hearthlands_metals.terminite_scrap":  "Terminite Scrap",
+    "item.hearthlands_metals.aeternium_scrap":  "Aeternium Scrap",
+    "item.hearthlands_metals.cincinnasite_scrap":  "Cincinnasite Scrap",
+    "item.hearthlands_metals.diamond_infused_steel_scrap":  "Diamond-Infused Steel Scrap",
+    "item.hearthlands_metals.netherite_infused_steel_scrap":  "Netherite-Infused Steel Scrap",
+    "block.hearthlands_metals.steel_block":  "Block of Steel",
+    "block.hearthlands_metals.diamond_infused_steel_block":  "Block of Diamond-Infused Steel",
+    "block.hearthlands_metals.netherite_infused_steel_block":  "Block of Netherite-Infused Steel"
+}
