@@ -5,5 +5,5 @@
   "package": "ht.hearthlands.kcwmenu.mixin",
   "plugin": "ht.hearthlands.kcwmenu.Setup",
   "compatibilityLevel": "JAVA_21",
-  "client": ["SelectionListMixin", "SplashManagerMixin", "TextBoxMixin"]
+  "client": ["AutoScaleMixin", "FancyMenuScaleMixin", "SelectionListMixin", "SplashManagerMixin", "TextBoxMixin"]
 }
