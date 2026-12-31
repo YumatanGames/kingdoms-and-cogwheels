@@ -8,7 +8,7 @@ You can play this pack without reading anything. But some things work differentl
 - **[Armor](Armor.md)**: the armor of Epic Knights, and why you can't craft iron armor anymore
 - **[MineColonies](MineColonies.md)**: what's different for your colony
 - **[Villagers](Villagers.md)**: families, names and who heals whom
-- **[Horses](Horses.md)**: breeds, bonding and the horn that calls your horse
+- **[Horses](Horses.md)**: breeds, bonding and the whistle that calls your horse
 - **[Animals](Animals.md)**: what changed and who's new
 - **[Enemies](Enemies.md)**: what changed and who's new
 - **[Everything else](Everything-else.md)**: seasons, rivers, rugs, leather, footpaths and more

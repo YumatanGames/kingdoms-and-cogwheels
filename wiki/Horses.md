@@ -12,7 +12,7 @@ Horses aren't just transport anymore. The full guide is in the game: the **Stabl
 
 - Ridden horses can **swim**.
 - Leaves don't stop you anymore.
-- **Tie it up fast:** put a lead in the horse's own lead slot, then click a fence from the saddle.
-- **Call it from anywhere:** sneak and use a **Copper Horn** on your horse. From then on, blowing the horn brings it to you.
+- **Tie it up fast:** open your horse's inventory and click a lead onto the slot below the armor. It looks like a banner slot, but the lead goes in. From then on, just right-click a fence from the saddle. The lead stays in the slot, so you only do this once.
+- **Call it:** press **P** to whistle and your horse comes to you. Press **G** for the list of your horses, where you can whistle for another one or send it home.
 - Horses even fit in a **boat**.
-- Wear a **Monocle** and look at a tamed horse to see its speed, jump and health.
+- Just look at a horse to see its speed, jump and health.
