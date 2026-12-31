@@ -43,7 +43,7 @@ def parts = [
          text: "Rugs from the head of an animal and its fur or hide, for the floor or the wall. Every rug shows the very animal it was made from."],
         [dir: 'Hearthlands Colony Helper', id: 'hearthlands_colony_helper', version: '1.4.0', name: 'K&C Helper: Colony',
          text: "Small helpers for MineColonies: danger warnings, an item magnet for herders and farmers, night shelter for animals, food ranks for dishes of other mods, villagers that leave the colony's things alone, and more."],
-        [dir: 'Kingdoms and Cogwheels Menu', id: 'kcw_menu', version: '1.0.1', name: 'K&C Helper: Menu',
+        [dir: 'Kingdoms and Cogwheels Menu', id: 'kcw_menu', version: '1.0.2', name: 'K&C Helper: Menu',
          text: "The warm, wooden menus of the pack."],
         [dir: 'TreeChop Diagonal Logs', id: 'treechop_diagonal_logs', version: '1.0.0', name: 'K&C Helper: TreeChop Diagonal Logs',
          text: "Makes TreeChop also follow logs that branch diagonally downward, so whole trees fall."],
@@ -84,3 +84,7 @@ tasks.named('jar') {
     from(jarList) { into 'META-INF/jarjar' }
     from('LICENSE') { rename { 'LICENSE_kcw_helper' } }
 }
+
+// Test-only code: goes into its own jar and is never shipped.
+sourceSets { dev { compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath } }
+tasks.register('devJar', Jar) { archiveClassifier = 'gamecheck'; from sourceSets.dev.output }

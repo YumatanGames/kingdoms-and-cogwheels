@@ -6,7 +6,7 @@ import java.util.List;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.events.GuiEventListener;
 import net.minecraft.client.gui.screens.TitleScreen;
-import net.neoforged.fml.ModList;
+import net.minecraft.network.chat.contents.TranslatableContents;
 import net.neoforged.neoforge.client.event.ScreenEvent;
 import net.neoforged.neoforge.client.gui.widget.ModsButton;
 
@@ -36,6 +36,7 @@ final class SmallButtons {
         if (mods == null || mods.getWidth() < 150) {
             return;
         }
+        noRealms(all, mods);
         int left = mods.getX();
         int right = mods.getX() + mods.getWidth();
         List<AbstractWidget> small = new ArrayList<>();
@@ -48,8 +49,7 @@ final class SmallButtons {
                 lowest = Math.max(lowest, widget.getY()); // the row with the settings
             }
         }
-        // Our FancyMenu layout hides Realms, which leaves two big buttons above the mods; without FancyMenu there are three.
-        int above = ModList.get().isLoaded("fancymenu") ? 2 : 3;
+        int above = 2; // two big buttons above the mods, because Realms is gone
         List<int[]> places = new ArrayList<>();
         for (int column = 0; column < 3; column++) {
             for (int row = -above; row <= 1; row++) {
@@ -73,6 +73,28 @@ final class SmallButtons {
                 places.remove(place);
             });
         }
+    }
+
+    /**
+     * Nobody can join a Realm with this many mods. Our FancyMenu layout hides the button too, but it only takes over
+     * when everything is loaded, and until then the button was there. The two above it move down into the gap.
+     */
+    private static void noRealms(List<AbstractWidget> all, AbstractWidget mods) {
+        for (AbstractWidget widget : all) {
+            if (!(widget.getMessage().getContents() instanceof TranslatableContents text)) {
+                continue;
+            }
+            switch (text.getKey()) {
+                case "menu.online" -> {
+                    widget.visible = false;
+                    widget.active = false;
+                }
+                case "menu.singleplayer" -> widget.setPosition(mods.getX(), mods.getY() - 2 * ROW);
+                case "menu.multiplayer" -> widget.setPosition(mods.getX(), mods.getY() - ROW);
+                default -> { }
+            }
+        }
+        all.removeIf(widget -> !widget.visible);
     }
 
     private SmallButtons() {}

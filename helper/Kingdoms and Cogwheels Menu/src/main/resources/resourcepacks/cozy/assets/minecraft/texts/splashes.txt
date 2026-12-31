@@ -19,7 +19,7 @@ Soup of the day: mushroom!
 Happiness in the colony: 10!
 The gears are purring!
 Every castle starts with dirt!
-Autumn all year round!
+Four seasons, one kingdom!
 The drawbridge squeaks a little!
 Sheep counted: 47!
 Bring a scarf for the airship!
@@ -27,7 +27,7 @@ The Farmer waves at you!
 Honey in the tea!
 Not a creeper in sight!
 There is a rug for that!
-The dragon is only decoration!
+The dragon is a rug now!
 Built with love and cobblestone!
 The mayor is on a coffee break!
 Bees included!
@@ -48,3 +48,11 @@ Knock knock, it's the Baker!
 Rain on the roof, tea in the cup!
 Everybody gets a cottage!
 Home is where the hut block is!
+Remember: more builders build more, faster!
+Most plants barely grow in winter. Plant ahead!
+Couriers are essential! Get a Warehouse ASAP!
+Explore away! But careful with the rivers!
+You need steel now! Don't skip it!
+Copper has real uses now!
+Try bronze tools! Nearly as good as iron.
+Use JEI to learn the new recipes!

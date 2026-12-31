@@ -6,6 +6,7 @@ This is where I keep track of bugs and ideas for my modpack **YANDO's Kingdoms &
 
 - **[Report a bug or share an idea](../../issues/new/choose)**
 - **[See what's already reported](../../issues)**
+- **[Read the wiki](wiki)**: steel, scrap, armor, horses, new enemies and what's different for your colony
 - **[Get the modpack on CurseForge](https://www.curseforge.com/minecraft/modpacks/kingdoms-cogwheels)**
 
 ## Before you report a bug
